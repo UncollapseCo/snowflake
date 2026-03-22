@@ -1,0 +1,42 @@
+syntax = "proto3";
+package snowflake;
+
+// message snowflake { uint64 value = 1; } // marker type
+
+message MyMessage {
+
+  /*
+  @snowflake
+  */
+  fixed64 id = 1;
+  string test = 2;
+
+  // @required
+  Submsg submsg = 3;
+}
+
+message Submsg { string sub = 1; }
+
+message TestOptionalMessage {
+  // @snowflake
+  optional fixed64 optional_id = 1;
+}
+
+message TestMarkedMessage {
+  // @snowflake<Test>
+  fixed64 marked_id = 1;
+}
+
+message TestRepeatedIdsMessage {
+  // @snowflake
+  repeated fixed64 ids = 1;
+}
+
+message BetterStringTest {
+  // @better
+  string a = 1;
+  // @better
+  optional string b = 2;
+  // @better
+  repeated string c = 3;
+}

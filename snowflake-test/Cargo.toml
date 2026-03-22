@@ -1,0 +1,19 @@
+[package]
+name = "snowflake-test"
+version = "0.1.0"
+edition = "2021"
+publish = ["gitea"]
+
+[dependencies]
+snowflake = { path = "../snowflake" }
+snowflake-prost-derive = { path = "../snowflake-prost-derive" }
+
+prost-derive = { path = "../prost-derive" }
+prost = { version = "0.12.6" }
+bytes = "1.11.1"
+
+[build-dependencies]
+prost-build = "0.12.6"
+
+[patch.crates-io]
+prost-derive = { path = "../prost-derive" }

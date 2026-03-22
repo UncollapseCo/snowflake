@@ -1,0 +1,2 @@
+[workspace]
+members = ["snowflake", "snowflake-prost-derive", "prost-derive", "snowflake-test"]
