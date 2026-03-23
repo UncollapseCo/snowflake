@@ -3,6 +3,7 @@ name = "snowflake-test"
 version = "0.1.0"
 edition = "2021"
 publish = ["gitea"]
+license = "MIT"
 
 [dependencies]
 snowflake = { path = "../snowflake" }

@@ -4,6 +4,7 @@ version = "1.0.0"
 edition = "2021"
 authors = ["Red Kalab <red@uncollapse.com>", "Ash <folf@uncollapse.com"]
 publish = ["gitea"]
+license = "MIT"
 
 [dependencies]
 serde = { version = "1.0.209", features = ["derive"], optional = true }

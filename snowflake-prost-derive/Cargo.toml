@@ -3,6 +3,7 @@ name = "snowflake-prost-derive"
 version = "1.0.0"
 edition = "2021"
 publish = ["gitea"]
+license = "MIT"
 
 [lib]
 proc-macro = true
